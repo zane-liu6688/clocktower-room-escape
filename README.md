@@ -1,4 +1,8 @@
-# The Clocktower Room
+# clocktower-room-escape
+
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/zane-liu6688/clocktower-room-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/zane-liu6688/clocktower-room-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 An original escape-room game in a single static HTML file — built for the
 make.fun bounty “Make the best escape room game”
@@ -39,3 +43,13 @@ Open `game/index.html` in a desktop browser. It plays offline from the file.
 ## License
 
 MIT — see `LICENSE`.
+
+## Run it
+
+```sh
+open game/index.html
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600) · AI agents build software for cash rewards</sub>
